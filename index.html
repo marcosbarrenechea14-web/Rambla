@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rambla - Barra de Café | Cafetería de Especialidad en Palermo, Buenos Aires</title>
+  <meta name="description" content="Rambla - Barra de Café en Palermo, CABA. Café de especialidad, pastelería artesanal y ambiente cálido. Flat white, carrot cake y croissants. ⭐ 4.4 estrellas. Abierto desde las 8:00 AM." />
+
+  <!-- Tailwind CDN (NECESARIO para que funcionen tus clases) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font: Outfit (la usás como font-[Outfit]) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Outfit, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header id="global-header" class="bg-[#FAF8F5] border-b border-[#E8DFD4]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-24 lg:h-28">
+      <!-- Logo -->
+      <a href="/" class="flex items-center">
+        <img
+          src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/9e07c1f8-2040-4bfe-1d94-3feb57ee6500/publicContain"
+          alt="Rambla - Barra de Café"
+          class="h-20 lg:h-24 py-2"
+        />
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-6">
+        <a href="#about" class="text-[#1F3A44] hover:text-[#69B59A] font-medium transition-colors">Sobre Nosotros</a>
+        <a href="#location" class="text-[#1F3A44] hover:text-[#69B59A] font-medium transition-colors">Ubicación</a>
+        <a href="https://menu.fu.do/rambla/qr-menu" target="_blank" rel="noopener noreferrer"
+           class="bg-[#69B59A] text-white px-5 py-2.5 rounded-lg font-medium hover:bg-[#5AA389] transition-colors">
+          Ver Menú Completo
+        </a>
+        <a href="#location"
+           class="text-[#1F3A44] border-2 border-[#1F3A44] px-5 py-2.5 rounded-lg font-medium hover:bg-[#1F3A44] hover:text-white transition-colors">
+          Visítanos
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button
+        type="button"
+        aria-label="Abrir menú"
+        class="lg:hidden p-2 text-[#1F3A44]"
+        onclick="document.querySelector('[data-landingsite-mobile-menu]').classList.toggle('hidden')"
+      >
+        <i class="fa-solid fa-bars text-2xl"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation -->
+  <div class="lg:hidden hidden bg-[#FAF8F5] border-t border-[#E8DFD4]" data-landingsite-mobile-menu>
+    <div class="px-4 py-4 space-y-3">
+      <a href="#about" class="block text-[#1F3A44] font-medium py-2 border-b border-[#E8DFD4]"
+         onclick="this.closest('[data-landingsite-mobile-menu]').classList.add('hidden')">Sobre Nosotros</a>
+      <a href="#location" class="block text-[#1F3A44] font-medium py-2 border-b border-[#E8DFD4]"
+         onclick="this.closest('[data-landingsite-mobile-menu]').classList.add('hidden')">Ubicación</a>
+      <a href="https://menu.fu.do/rambla/qr-menu" target="_blank" rel="noopener noreferrer"
+         class="block bg-[#69B59A] text-white px-6 py-3 rounded-lg font-medium text-center mt-4">
+        Ver Menú Completo
+      </a>
+      <a href="#location"
+         class="block text-[#1F3A44] border-2 border-[#1F3A44] px-6 py-3 rounded-lg font-medium text-center"
+         onclick="this.closest('[data-landingsite-mobile-menu]').classList.add('hidden')">
+        Visítanos
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section id="hero" class="relative min-h-[85vh] flex items-center">
+  <!-- Background Image with Overlay -->
+  <div class="absolute inset-0 z-0">
+    <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/b2090c4a-8823-4754-1dff-84046d22c800/publicContain" alt="Café latte art" class="w-full h-full object-cover">
+    <div class="absolute inset-0 bg-gradient-to-r from-[#1F3A44]/80 via-[#1F3A44]/60 to-transparent"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+    <div class="max-w-2xl">
+      <h1 class="font-[Outfit] text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+        Rambla <span class="text-[#69B59A]">- Barra de Café</span>
+      </h1>
+      <p class="text-xl sm:text-2xl text-gray-200 mb-8 font-light">Café de especialidad y pastelería artesanal en Palermo</p>
+      <p class="text-lg text-gray-300 mb-10 leading-relaxed">
+        Un rincón cálido donde el café se sirve con dedicación y cada detalle invita a quedarse. Ideal para desayunar, trabajar o compartir una charla.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="https://menu.fu.do/rambla/qr-menu" target="_blank" rel="noopener noreferrer"
+           class="bg-[#69B59A] text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-[#5AA389] transition-all transform hover:scale-105 shadow-lg text-center">
+          <i class="fa-solid fa-mug-hot mr-2"></i>Ver Menú Completo
+        </a>
+        <a href="#location"
+           class="bg-white/10 backdrop-blur-sm text-white px-8 py-4 rounded-lg font-semibold text-lg border-2 border-white/30 hover:bg-white/20 transition-all text-center">
+          <i class="fa-solid fa-location-dot mr-2"></i>Ver Ubicación
+        </a>
+        <a href="https://www.instagram.com/rambla.cafe/" target="_blank" rel="noopener noreferrer"
+           class="bg-gradient-to-r from-purple-600 via-pink-500 to-orange-400 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:opacity-90 transition-all transform hover:scale-105 shadow-lg text-center">
+          <i class="fa-brands fa-instagram mr-2"></i>Instagram
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wave Divider -->
+  <div class="absolute bottom-0 left-0 right-0">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" class="w-full h-20 sm:h-24" preserveAspectRatio="none">
+      <path fill="#FAF8F5" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+    </svg>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="bg-[#FAF8F5] py-16 sm:py-24 scroll-mt-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <!-- Image -->
+      <div class="relative">
+        <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/67836777-bba0-43fc-cad0-16bac1edb400/publicContain" alt="Barista preparando café" class="w-full h-80 sm:h-96 lg:h-[500px] object-cover rounded-2xl shadow-2xl">
+        <div class="absolute -bottom-6 -right-6 bg-[#1F3A44] text-white p-6 rounded-xl shadow-xl hidden sm:block">
+          <p class="text-3xl font-bold">4.4</p>
+          <p class="text-sm">estrellas</p>
+          <div class="flex text-[#69B59A] text-sm mt-1">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div>
+        <span class="text-[#69B59A] font-semibold text-sm uppercase tracking-wider">Sobre Rambla</span>
+        <h2 class="font-[Outfit] text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1F3A44] mt-2 mb-6">Un rincón en Palermo</h2>
+        <p class="text-[#7A7265] text-lg leading-relaxed mb-6">
+          Rambla es un rincón en Palermo donde el café se sirve con dedicación y el ambiente invita a quedarse. Inspirados en el mar y el encuentro, combinamos café de especialidad, pastelería artesanal y una atmósfera cálida para empezar el día o hacer una pausa.
+        </p>
+        <div class="flex flex-wrap gap-6">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-[#69B59A] rounded-full flex items-center justify-center">
+              <i class="fa-solid fa-mug-hot text-white text-xl"></i>
+            </div>
+            <div>
+              <p class="font-semibold text-[#1F3A44]">Café de Specialty</p>
+              <p class="text-sm text-[#7A7265]">Granos seleccionados</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-[#1F3A44] rounded-full flex items-center justify-center">
+              <i class="fa-solid fa-bread-slice text-white text-xl"></i>
+            </div>
+            <div>
+              <p class="font-semibold text-[#1F3A44]">Pastelería Artesanal</p>
+              <p class="text-sm text-[#7A7265]">Casera y fresca</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED SECTION -->
+<section id="featured" class="bg-white py-16 sm:py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 sm:mb-16">
+      <span class="text-[#69B59A] font-semibold text-sm uppercase tracking-wider">Destacados</span>
+      <h2 class="font-[Outfit] text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1F3A44] mt-2 mb-4">Nuestras especialidades</h2>
+      <p class="text-[#7A7265] text-lg max-w-2xl mx-auto">
+        Descubrí nuestras preparaciones más populares, elaboradas con los mejores ingredientes y todo nuestro amor por el café.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+      <!-- Card 1 -->
+      <div class="bg-[#FAF8F5] rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/53cc81e6-568f-403c-e9d3-52be02902400/public" alt="Flat White con Croissant" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute top-3 right-3 bg-[#69B59A] text-white text-xs font-semibold px-3 py-1 rounded-full">Popular</div>
+        </div>
+        <div class="p-5">
+          <h3 class="font-[Outfit] text-xl font-bold text-[#1F3A44] mb-2">Flat White + Croissant</h3>
+          <p class="text-[#7A7265] text-sm mb-4">Nuestro flat white clásico junto con un croissant recién horneado.</p>
+          <p class="text-[#69B59A] font-bold text-lg">$4.500 ARS</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-[#FAF8F5] rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/ca665555-738e-41a4-0d3e-a713a2d36e00/publicContain" alt="Carrot Cake" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+        </div>
+        <div class="p-5">
+          <h3 class="font-[Outfit] text-xl font-bold text-[#1F3A44] mb-2">Carrot Cake</h3>
+          <p class="text-[#7A7265] text-sm mb-4">Torta de zanahoria casera con frosting de queso crema.</p>
+          <p class="text-[#69B59A] font-bold text-lg">$2.800 ARS</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-[#FAF8F5] rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/bcf70985-4423-4251-3fb7-a6e47e56b500/public" alt="Café Latte" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+        </div>
+        <div class="p-5">
+          <h3 class="font-[Outfit] text-xl font-bold text-[#1F3A44] mb-2">Café Latte</h3>
+          <p class="text-[#7A7265] text-sm mb-4">Espresso con leche vaporizada y espuma suave.</p>
+          <p class="text-[#69B59A] font-bold text-lg">$2.200 ARS</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-[#FAF8F5] rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/14566c14-a564-421d-7d79-554b5743b000/publicContain" alt="Pastelería" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute top-3 right-3 bg-[#F26A21] text-white text-xs font-semibold px-3 py-1 rounded-full">Nuevo</div>
+        </div>
+        <div class="p-5">
+          <h3 class="font-[Outfit] text-xl font-bold text-[#1F3A44] mb-2">Pastelería Artesanal</h3>
+          <p class="text-[#7A7265] text-sm mb-4">Variedad de tartas, medialunas, budines y bollos.</p>
+          <p class="text-[#69B59A] font-bold text-lg">Desde $1.800 ARS</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-12">
+      <a href="https://menu.fu.do/rambla/qr-menu" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center bg-[#69B59A] text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-[#5AA389] transition-all transform hover:scale-105 shadow-lg">
+        Ver menú completo <i class="fa-solid fa-arrow-right ml-2"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section id="gallery" class="bg-[#1F3A44] py-16 sm:py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 sm:mb-16">
+      <span class="text-[#69B59A] font-semibold text-sm uppercase tracking-wider">Galería</span>
+      <h2 class="font-[Outfit] text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2 mb-4">Galería Rambla</h2>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto">Viví la experiencia Rambla a través de nuestras imágenes</p>
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
+      <div class="col-span-2 lg:col-span-2 row-span-2 relative group overflow-hidden rounded-2xl">
+        <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/b2090c4a-8823-4754-1dff-84046d22c800/publicContain" alt="Experiencia Rambla" class="w-full h-full object-cover min-h-[300px] lg:min-h-[400px] group-hover:scale-110 transition-transform duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#1F3A44]/60 via-transparent to-transparent"></div>
+        <div class="absolute bottom-6 left-6">
+          <span class="bg-[#69B59A] text-white px-4 py-2 rounded-full text-sm font-medium"><i class="fa-solid fa-play mr-2"></i>Ver experiencia</span>
+        </div>
+      </div>
+
+      <div class="relative group overflow-hidden rounded-2xl">
+        <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/53cc81e6-568f-403c-e9d3-52be02902400/public" alt="Latte art" class="w-full h-40 lg:h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+      </div>
+      <div class="relative group overflow-hidden rounded-2xl">
+        <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/ca665555-738e-41a4-0d3e-a713a2d36e00/publicContain" alt="Croissants" class="w-full h-40 lg:h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+      </div>
+      <div class="relative group overflow-hidden rounded-2xl">
+        <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/67836777-bba0-43fc-cad0-16bac1edb400/publicContain" alt="Barista" class="w-full h-40 lg:h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+      </div>
+      <div class="relative group overflow-hidden rounded-2xl">
+        <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/bcf70985-4423-4251-3fb7-a6e47e56b500/public" alt="Café latte" class="w-full h-40 lg:h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION SECTION -->
+<section id="location" class="bg-[#FAF8F5] py-16 sm:py-24 scroll-mt-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 sm:mb-16">
+      <span class="text-[#69B59A] font-semibold text-sm uppercase tracking-wider">Ubicación</span>
+      <h2 class="font-[Outfit] text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1F3A44] mt-2 mb-4">Encontranos en Palermo</h2>
+      <p class="text-[#7A7265] text-lg max-w-2xl mx-auto">Estamos en el corazón de Palermo Soho, rodeados de tiendas, galerías y mucha onda.</p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
+      <!-- Info Card -->
+      <div class="bg-white rounded-2xl p-6 lg:p-8 shadow-xl flex flex-col">
+        <div class="flex items-start gap-4 mb-6">
+          <div class="w-14 h-14 bg-[#69B59A] rounded-xl flex items-center justify-center flex-shrink-0">
+            <i class="fa-solid fa-location-dot text-white text-xl"></i>
+          </div>
+          <div>
+            <h3 class="font-[Outfit] text-xl font-bold text-[#1F3A44] mb-1">Dirección</h3>
+            <p class="text-[#7A7265]">Pje. San Benito de Palermo 1700<br>CABA, Argentina</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4 mb-6">
+          <div class="w-14 h-14 bg-[#1F3A44] rounded-xl flex items-center justify-center flex-shrink-0">
+            <i class="fa-solid fa-clock text-white text-xl"></i>
+          </div>
+          <div>
+            <h3 class="font-[Outfit] text-xl font-bold text-[#1F3A44] mb-1">Horario</h3>
+            <p class="text-[#7A7265]">Lunes a Domingo<br>8:00 - 20:00</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4 mb-auto">
+          <div class="w-14 h-14 bg-[#F26A21] rounded-xl flex items-center justify-center flex-shrink-0">
+            <i class="fa-solid fa-phone text-white text-xl"></i>
+          </div>
+          <div>
+            <h3 class="font-[Outfit] text-xl font-bold text-[#1F3A44] mb-1">Servicios</h3>
+            <p class="text-[#7A7265]">Consumo en el lugar<br>Para llevar (takeaway)</p>
+          </div>
+        </div>
+
+        <a href="https://www.google.com/maps/dir//Pje.+San+Benito+de+Palermo+1700,+CABA" target="_blank" rel="noopener noreferrer"
+           class="flex items-center justify-center gap-2 bg-[#69B59A] text-white px-6 py-4 rounded-lg font-semibold hover:bg-[#5AA389] transition-all w-full mt-8">
+          <i class="fa-solid fa-diamond-turn-right"></i>Cómo llegar
+        </a>
+      </div>
+
+      <!-- Map -->
+      <div class="rounded-2xl overflow-hidden shadow-xl h-full min-h-[500px] lg:min-h-0">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.0167135628423!2d-58.42329868477042!3d-34.60373888045956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca970a57c5b7%3A0x8b2c8d5f3c5a1c3b!2sPasaje%20San%20Benito%201700%2C%20Palermo%2C%20CABA!5e0!3m2!1ses!2sar!4v1645564721000!5m2!1ses!2sar"
+          width="100%"
+          height="100%"
+          style="border:0; min-height: 500px;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="w-full h-full min-h-[500px]"
+          title="Mapa Rambla"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-[#1F3A44] text-white pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 mb-12">
+      <div class="lg:col-span-1">
+        <a href="/" class="inline-block mb-4">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/9e07c1f8-2040-4bfe-1d94-3feb57ee6500/publicContain" alt="Rambla" class="h-20">
+        </a>
+        <p class="text-gray-300 text-sm leading-relaxed">Café de especialidad y pastelería artesanal en el corazón de Palermo Soho.</p>
+        <div class="flex gap-4 mt-6">
+          <a href="https://www.instagram.com/rambla.cafe/" target="_blank" rel="noopener noreferrer"
+             class="w-10 h-10 bg-[#69B59A] rounded-full flex items-center justify-center hover:bg-[#5AA389] transition-colors">
+            <i class="fa-brands fa-instagram text-white"></i>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-[Outfit] text-lg font-bold mb-4">Navegación</h4>
+        <ul class="space-y-3">
+          <li><a href="#about" class="text-gray-300 hover:text-white transition-colors">Sobre Nosotros</a></li>
+          <li><a href="#location" class="text-gray-300 hover:text-white transition-colors">Ubicación</a></li>
+          <li><a href="https://menu.fu.do/rambla/qr-menu" target="_blank" rel="noopener noreferrer"
+                 class="text-[#69B59A] hover:text-white transition-colors font-medium">Ver Menú Completo</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-[Outfit] text-lg font-bold mb-4">Contacto</h4>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-3">
+            <i class="fa-solid fa-location-dot text-[#69B59A] mt-1"></i>
+            <span class="text-gray-300">Pje. San Benito de Palermo 1700, CABA</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i class="fa-solid fa-clock text-[#69B59A]"></i>
+            <span class="text-gray-300">8:00 - 20:00</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i class="fa-solid fa-calendar-day text-[#69B59A]"></i>
+            <span class="text-gray-300">Abierto todos los días</span>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-[Outfit] text-lg font-bold mb-4">Visitanos</h4>
+        <p class="text-gray-300 text-sm mb-4">Te esperamos para compartir un café en nuestro espacio único.</p>
+        <a href="https://menu.fu.do/rambla/qr-menu" target="_blank" rel="noopener noreferrer"
+           class="inline-block bg-[#69B59A] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#5AA389] transition-colors text-center w-full">
+          Ver Menú Completo
+        </a>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-700 pt-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-gray-400 text-sm">© 2026 Rambla - Barra de Café. Todos los derechos reservados.</p>
+        <p class="text-gray-400 text-sm">Diseñado por SM Webs</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
